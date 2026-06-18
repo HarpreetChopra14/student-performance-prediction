@@ -35,3 +35,6 @@ Enter Study Hours (1-12): 6
 ----- Prediction Result -----
 Study Hours: 6.0
 Predicted Marks: 71.61
+## Project Output
+
+![Output](output.png)
